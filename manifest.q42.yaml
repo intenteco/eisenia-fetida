@@ -1,0 +1,75 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  dwc: "http://rs.tdwg.org/dwc/terms/"
+  uberon: "http://purl.obolibrary.org/obo/UBERON_"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/taxa/eisenia-fetida"
+"@type":
+  - "HypermediaAssetManifest"
+  - "SpeciesEmbodiment"
+  - "ecopunk:TaxonEmbodiment"
+schema_version: "yaml-ld-q42/v2"
+name: "eisenia-fetida"
+slug: "eisenia-fetida"
+title: "Eisenia fetida (Savigny, 1826) (Red Wiggler Compost Worm)"
+did: "did:q42:taxon:eisenia_fetida"
+domain: "biosphere"
+domestication_status: "managed_vermiculture"
+progenitor_taxon: "Eisenia fetida (Palaearctic forest-litter lumbricid)"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+biodiversity_identifiers:
+  scientific_name: "Eisenia fetida (Savigny, 1826)"
+  family: "Lumbricidae"
+  order: "Crassiclitellata"
+  afd_concept_iri: "https://biodiversity.org.au/afd/taxa/e709a12d-5366-4070-b328-61acc1121a84"
+  gbif_usage_key: 5815560
+  ala_occurrence_count: 99
+dimensions_si:
+  height_m: 0.007
+  body_length_m: 0.088
+  body_width_m: 0.014
+  adult_mass_kg: 0.0009
+  body_temperature_c: 21.0
+  basal_metabolic_rate_w: 0.002
+twin_family_manifest:
+  sex_morphs: ["SimultaneousHermaphrodite"]
+  lifecycle_stages:
+    - stage: "SeedOrSpore"
+      age_days: 0.0
+      scale: 0.08
+    - stage: "Juvenile"
+      age_days: 60.0
+      scale: 0.48
+    - stage: "Adult"
+      age_days: 730.0
+      scale: 1.00
+    - stage: "Senescent"
+      age_days: 3285.0
+      scale: 0.96
+    - stage: "Deceased"
+      age_days: 4000.0
+      scale: 0.92
+  procedural_seed_cohorts: [101, 202, 303, 404]
+representation_profiles:
+  - id: "film"
+    resource: "dist/eisenia-fetida-pbr.10d"
+  - id: "open_world_game"
+    resource: "dist/lods/lod0.10d"
+  - id: "cartoon"
+    resource: "dist/lods/lod1.10d"
+multiscale_strata:
+  L0_Continuum: "substrate_contact_and_burrow_or_pasture_horizon_m64"
+  L1_RigidArticulated: "skl2_axial_appendicular_dqs_biomechanical_rig"
+  L2_SoftBodyFluid: "respiratory_pelage_and_foraging_soft_tissue_mrp1"
+  L3_MolecularChemical: "keratin_collagen_atp_metabolic_energetics"
+  L4_CellularBiological: "myocyte_sarcomere_and_mechanoreceptor_afferents"
+  L5_EcologicalGeomorphic: "trophic_grazing_seed_dispersal_and_nutrient_cycling"
+  L6_QuantumPhysics: "avian_cryptochrome_radical_pair_and_mitochondrial_electron_transport"
