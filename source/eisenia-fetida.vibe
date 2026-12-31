@@ -51,7 +51,7 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     normal_map: surface_pbr_set.normal,
     orm_map: surface_pbr_set.orm,
     albedo: surface_maps.colour,
-    entity_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida",
+    entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida",
     topology: true,
     spatial_index: true
 });
@@ -60,51 +60,51 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.002, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 245 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.02464, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 242 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.01584, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.01232, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00315, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00315, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
-        { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.02112, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 235 }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.002, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.02464, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 242 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.01584, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.01232, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00315, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00315, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.02112, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 235 }
     ]
 });
 
 let rig_binds = [
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_pelvis_root", world_position_m: [0.0, 0.00315, -0.01056], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_thoracic_spine", world_position_m: [0.0, 0.00364, 0.0088], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cervical_neck", world_position_m: [0.0, 0.00476, 0.02112], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cranium_jaw", world_position_m: [0.0, 0.0056, 0.02992], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_appendage_left", world_position_m: [-0.0042, 0.00105, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_appendage_right", world_position_m: [0.0042, 0.00105, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_caudal_tail", world_position_m: [0.0, 0.00245, -0.0308], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_pelvis_root", world_position_m: [0.0, 0.00315, -0.01056], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_thoracic_spine", world_position_m: [0.0, 0.00364, 0.0088], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cervical_neck", world_position_m: [0.0, 0.00476, 0.02112], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cranium_jaw", world_position_m: [0.0, 0.0056, 0.02992], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_appendage_left", world_position_m: [-0.0042, 0.00105, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_appendage_right", world_position_m: [0.0042, 0.00105, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_caudal_tail", world_position_m: [0.0, 0.00245, -0.0308], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
 ];
 
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.05, actor_group_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida"
+    falloff_m: 0.05, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida"
 });
 
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.05, actor_group_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida",
+    falloff_m: 0.05, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida",
     morph_targets: [
         {
-            iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#morph_respiratory_ribcage_expansion",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#morph_respiratory_ribcage_expansion",
             deltas: [
                 { vertex: 0, position_m: [0.00042, 0.0002, 0.0] },
                 { vertex: 1, position_m: [-0.00042, 0.0002, 0.0] }
             ]
         },
         {
-            iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#morph_forage_graze_posture",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#morph_forage_graze_posture",
             deltas: [
                 { vertex: 2, position_m: [0.0, -0.00056, 0.00352] },
                 { vertex: 3, position_m: [0.0, -0.00042, 0.0] }
             ]
         },
         {
-            iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#morph_vocal_gular_call",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#morph_vocal_gular_call",
             deltas: [
                 { vertex: 4, position_m: [0.0, 0.00021, 0.00176] }
             ]
@@ -123,7 +123,7 @@ let pheno_male = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", 
 
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida",
     envelope: { length_m: [0.0001, 0.264], width_m: [0.0001, 0.2], height_m: [0.0001, 0.2], mass_kg: [1e-06, 0.1] },
     frame_mass_kg: 0.0009,
     phenotypes: [
@@ -133,9 +133,9 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        { action_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#act_locomote_and_forage", anchor_joint_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ecopunk.org/topic/fauna_locomotion", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#act_graze_or_perch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cranium_jaw", capability_iri: "https://ecopunk.org/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ecopunk.org/topic/herbivore_bite_impulse", category: "biological" },
-        { action_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#act_acoustic_vocalization", anchor_joint_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#joint_cervical_neck", capability_iri: "https://ecopunk.org/ontology/biosphere#BioacousticCall", topic_iri: "https://ecopunk.org/topic/fauna_vocalization", category: "sensing" }
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#act_locomote_and_forage", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_pelvis_root", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ns.civics.au/ecopunk/topic/fauna_locomotion", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#act_graze_or_perch", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cranium_jaw", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ns.civics.au/ecopunk/topic/herbivore_bite_impulse", category: "biological" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#act_acoustic_vocalization", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#joint_cervical_neck", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#BioacousticCall", topic_iri: "https://ns.civics.au/ecopunk/topic/fauna_vocalization", category: "sensing" }
     ],
     developmental_keyframes: [
         { age_days: 1.0, stage: 0, crown_scale: 0.14, trunk_scale: 0.14, lai_multiplier: 0.10 },
@@ -148,11 +148,11 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#gtop",
     metric_regime: "Euclidean",
     graphs: [
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#foot_perch_and_foraging_sockets",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#foot_perch_and_foraging_sockets",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [
@@ -167,8 +167,8 @@ let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs",
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1400, max_error: 0.00021 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 450, max_error: 0.00056 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/eisenia-fetida#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#lod2", topology: true, spatial_index: true });
 
 let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [-35.3, 149.12], base_elevation_m: 580.0, grid_side: 16, record_mode: "strata",

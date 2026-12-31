@@ -1,9 +1,9 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/eisenia-fetida>
+<https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida>
     a ecopunk:TaxonEmbodiment , dwc:Taxon ;
     dwc:scientificName "Eisenia fetida (Savigny, 1826)" ;
     dwc:vernacularName "Red Wiggler Compost Worm" ;
@@ -26,11 +26,11 @@
 
 
 {
-    ?animal ecopunk:taxon <https://ecopunk.org/entity/taxa/eisenia-fetida> ;
+    ?animal ecopunk:taxon <https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida> ;
             ecopunk:grazesTarget ?plant .
     ?plant ecopunk:taxon ?plantTaxon .
-    <https://ecopunk.org/entity/taxa/eisenia-fetida> ecopunk:canGrazeTaxon ?plantTaxon .
+    <https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida> ecopunk:canGrazeTaxon ?plantTaxon .
 } => {
-    ?animal ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/eisenia-fetida#morph_forage_graze_posture> .
+    ?animal ecopunk:activatesMorph <https://ns.civics.au/ecopunk/entity/taxa/eisenia-fetida#morph_forage_graze_posture> .
     ?plant ecopunk:receivesDefoliationImpulse "0.18"^^xsd:double .
 } .
