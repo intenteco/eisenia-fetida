@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 276032,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eisenia-fetida\\dist\\eisenia-fetida-pbr.10d",
+    "path": "eisenia-fetida/dist/eisenia-fetida-pbr.10d",
     "sha256": "6f3e38e8d5cadd7890da95ef3b5bf7294840e5e2d4b0b39917190d543349d0e9"
   },
   "textures": {
     "asset_key": "outputs/eisenia-fetida-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eisenia-fetida\\dist\\eisenia-fetida.hmc",
+    "hmc_path": "eisenia-fetida/dist/eisenia-fetida.hmc",
     "hmc_sha256": "26ebd3217c225ff42b99cc553efed888338d1ba9b43bfbe1fa459079fcc14e7f",
     "requested": 0,
     "resident": 0
